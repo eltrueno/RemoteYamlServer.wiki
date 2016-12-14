@@ -4,8 +4,8 @@ This is a little wiki to understand how this works
 ## How it works?
 ### Step by step 
 1. The client connects to the server
-2. Server request the password to the client
-3. The Client enter password
+2. The Server request the password to the client
+3. The Client enter the password
 4. The server validate (or not) the password and "say" the "decision" to the client
 5. The client interprets the server decision, if the password was correct, can continuate
 6. Server is now waiting for client requests
