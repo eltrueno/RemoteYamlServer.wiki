@@ -1,4 +1,4 @@
-# RemoteYamlServer
+# RemoteYaml
 This is a little wiki to understand how this works
 
 ## How it works?
