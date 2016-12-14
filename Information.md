@@ -3,7 +3,7 @@ This is a little wiki to understand how this works
 
 ## How it works?
 ### Step by step 
-1. Client connect to the server
+1. The client connects to the server
 2. Server request the password to client
 3. Client enter password
 4. Server validate (or not) the password and "tell" the "decision" to the client
@@ -27,7 +27,7 @@ To understand a bit more how work this, you need to know all codes used in pre-r
 
 | Code | Description |
 | :-: | :-: |
-| 10 | Server requests login to the client |
+| 10 | The server requests login to the client |
 | 20 | The Client do a pre-request to the server |
 | 30 | Successful login |
 | 31 | The Server got the pre-request and is ready |
