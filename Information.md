@@ -4,11 +4,11 @@ This is a little wiki to understand how this works
 ## How it works?
 ### Step by step 
 1. The client connects to the server
-2. Server request the password to client
-3. Client enter password
-4. Server validate (or not) the password and "tell" the "decision" to the client
-5. Client interprets the server decision, if the password was correct, can continuate
-6. Server is waiting for client requests
+2. Server request the password to the client
+3. The Client enter password
+4. The server validate (or not) the password and "say" the "decision" to the client
+5. The client interprets the server decision, if the password was correct, can continuate
+6. Server is now waiting for client requests
 
 ### How server interprets the client requests?
 As i said before, if the login was successful, server will be waiting for the client requests, so, how requests work?
