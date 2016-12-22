@@ -2,6 +2,7 @@
 This is a little wiki to understand how this works
 
 ## How it works?
+**NOTE:** Cause it uses SSL sockets, all data are encrypted.
 ### Step by step 
 1. The client connects to the server
 2. The Server request the password to the client
@@ -18,10 +19,25 @@ Firstly, step by step:
 2. Server send a confirmation to the client
 3. The client send a JSON request
 4. Server interprets the request
+5. Server send if the request can be processed (or not)
 5. Server send data requested to the client (in JSON)
 
 Yeah, it uses json.
 
+## Request Structure
+Values:
+* type: the type of the object requested
+* file: file path key
+* path: yml object path
+
+Example:
+```json
+{
+ "type": "STRING",
+ "file": "\\file.yml",
+ "path": "path.str"
+}
+```
 ## Protocol codes
 To understand a bit more how work this, you need to know all codes used in pre-requests, login requests, etc... So here you have them.
 
@@ -33,6 +49,7 @@ To understand a bit more how work this, you need to know all codes used in pre-r
 | 31 | The Server got the pre-request and is ready |
 | 40 | login failed: incorrect password |
 | 41 | login failed: already connected |
+| 51 | Server request processation exception |
 
 
 
